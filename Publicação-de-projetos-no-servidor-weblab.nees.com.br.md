@@ -46,7 +46,7 @@ A gente vai utilizar o gestor de aplicações PM2 para gerenciar sua aplicação
 Inicializar a aplicação 
 
 ```
-$ pm2 start Server.js
+pm2 start Server.js
 ```
 
 A aplicação irá rodar no website: 
@@ -57,13 +57,13 @@ A aplicação irá rodar no website:
 Parar a aplicação 
 
 ```
-$ pm2 stop Server.js
+pm2 stop Server.js
 ```
 
 Listar o estado da aplicação 
 
 ```
-$ pm2 monit
+pm2 monit
 ```
 
 Maior informação [https://pm2.keymetrics.io/docs/usage/quick-start/](https://pm2.keymetrics.io/docs/usage/quick-start/)
