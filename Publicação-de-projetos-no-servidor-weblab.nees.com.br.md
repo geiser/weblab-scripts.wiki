@@ -51,7 +51,7 @@ pm2 start Server.js
 
 A aplicação irá rodar no website: 
 
- - [https://weblab.nees.com.br/[username]](https://weblab.nees.com.br/ [])
+ - https://weblab.nees.com.br/[username]
 
 
 Parar a aplicação 
