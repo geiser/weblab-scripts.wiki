@@ -6,7 +6,7 @@ Welcome to the weblab-scripts wiki!
 ## Acesso na plataforma
 
 ``` 
-ssh -p [:port] [username]@proxy-academico.nees.com.br
+ssh -p 8225 [username]@proxy-academico.nees.com.br
 ```
 
 *Obs.*: Para o primeiro acesso, a senha são os oito últimos dígitos do seu número de celular.
