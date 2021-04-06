@@ -98,7 +98,7 @@ pm2 stop Server.js
 Listar o estado da aplicação 
 
 ```
-pm2 monit
+pm2 status
 ```
 
 Maior informação [https://pm2.keymetrics.io/docs/usage/quick-start/](https://pm2.keymetrics.io/docs/usage/quick-start/)
