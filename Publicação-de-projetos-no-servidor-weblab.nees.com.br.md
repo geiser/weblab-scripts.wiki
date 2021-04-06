@@ -9,8 +9,10 @@ Welcome to the weblab-scripts wiki!
 ssh -p 8225 [username]@proxy-academico.nees.com.br
 ```
 
-*Obs.*: Para o primeiro acesso, a senha são os oito últimos dígitos do seu número de celular.
+*Obs.*:
 
+- Para o primeiro acesso, a senha são os oito últimos dígitos do seu número de celular.
+- Usuário windows para acesso na plataforma precisam baixar algum cliente SSH (https://www.putty.org).
 
 ## Copiar seu projeto do GitHub para a plataforma
 
