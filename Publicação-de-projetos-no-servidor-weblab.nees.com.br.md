@@ -14,22 +14,39 @@ ssh -p 8225 [username]@proxy-academico.nees.com.br
 - Para o primeiro acesso, a senha são os oito últimos dígitos do seu número de celular.
 - Usuário windows para acesso na plataforma precisam baixar algum cliente SSH (https://www.putty.org).
 
-## Copiar seu projeto do GitHub para a plataforma
+## Baixar seu projeto do GitHub para o servidor NEES
 
 ```
 git clone [url of your GitHub.com repository] [folder name] 
-cd [folder name]
 ```
 
-## Mudar a porta `8080` proxy de sua aplicação
 
-Arquivo `Server.js` (linhas ~ 49 - 50) 
+## Intalar as librarias e pacotes da aplicação
+
+```
+cd [folder name]
+npm install 
+```
+
+## Mudar a porta `8080` proxy de sua aplicação para o proxy adequado
+
+No arquivo `Server.js` (linhas ~ 49 - 50) 
 
 ```
 app.listen(8080, 'localhost');
 ```
 
-Arquivo `webapp/scripts/services.js` (linhas ~ 106 - 107) 
+Deve-se mudar por:
+
+```
+app.listen([reverse proxy], 'localhost');
+```
+
+*Obs.*: A lista de proxies [reverse proxy] de cada aplicação foi enviada no grupo da disciplina, mas pode solicitar ela a qualquer momento no chat ou no email do professor geiser@alumni.usp.br
+
+## Mudar a url no qual o serviço de requisição é assinado
+
+No arquivo `webapp/scripts/services.js` (linhas ~ 106 - 107) 
 
 ```
 webapp/scripts/services.js
@@ -39,7 +56,19 @@ webapp/scripts/services.js
             dataType: "json",
 ```
 
-*Obs.*: A lista de proxies de cada aplicação será enviada por privado.
+
+Deve-se mudar por:
+
+```
+webapp/scripts/services.js
+    this.save = function() {
+        $http({
+            url: "hhttps://weblab.nees.com.br/[user name]/save-response",
+            dataType: "json",
+```
+
+*Obs.*: A lista de usuários [user name] de cada aplicação foi enviada no grupo da disciplina, mas pode solicitar ela a qualquer momento no chat ou no email do professor geiser@alumni.usp.br
+
 
 ## Executar sua aplicação 
 
