@@ -21,7 +21,7 @@ git clone [url of your GitHub.com repository] [folder name]
 ```
 
 
-## Intalar as librarias e pacotes da aplicação
+## Instalar as librarias e pacotes da aplicação
 
 ```
 cd [folder name]
