@@ -3,36 +3,10 @@ Welcome to the weblab-scripts wiki!
 
 # Publicação de projetos no servidor weblab.nees.com.br
 
-## Acesso na plataforma
 
-``` 
-ssh -p 8225 [username]@proxy-academico.nees.com.br
-```
+## (1) Preparar o código para ser executado no servidor NEES
 
-*Obs.*:
-
-- Para o primeiro acesso, a senha são os oito últimos dígitos do seu número de celular.
-- Para usuário de windows, baixar algum cliente SSH (https://www.putty.org).
-
-  - Nome do usuário: [username]
-  - Host: proxy-academico.nees.com.br
-  - Port: 8225
-
-## Baixar seu projeto do GitHub para o servidor NEES
-
-```
-git clone [url of your GitHub.com repository] [folder name] 
-```
-
-
-## Instalar as librarias e pacotes da aplicação
-
-```
-cd [folder name]
-npm install 
-```
-
-## Mudar a porta `8080` proxy de sua aplicação para o proxy adequado
+### Mudar a porta `8080` proxy de sua aplicação para o proxy adequado
 
 No arquivo `Server.js` (linhas ~ 49 - 50) 
 
@@ -48,7 +22,7 @@ app.listen([reverse proxy], 'localhost');
 
 *Obs.*: A lista de proxies [reverse proxy] de cada aplicação foi enviada no grupo da disciplina, mas pode solicitar ela a qualquer momento no chat ou no email do professor geiser@alumni.usp.br
 
-## Mudar a url no qual o serviço de requisição é assinado
+### Mudar a url no qual o serviço de requisição é assinado
 
 No arquivo `webapp/scripts/services.js` (linhas ~ 106 - 107) 
 
@@ -72,6 +46,48 @@ webapp/scripts/services.js
 ```
 
 *Obs.*: A lista de usuários [user name] de cada aplicação foi enviada no grupo da disciplina, mas pode solicitar ela a qualquer momento no chat ou no email do professor geiser@alumni.usp.br
+
+Atualize o código com as mudanças no seu github
+
+```
+git push
+```
+
+
+## (2) Acessar no servidor NEES
+
+``` 
+ssh -p 8225 [username]@proxy-academico.nees.com.br
+```
+
+*Obs.*:
+
+- Para o primeiro acesso, a senha são os oito últimos dígitos do seu número de celular.
+- Para usuário de windows, baixar algum cliente SSH (https://www.putty.org).
+
+  - Nome do usuário: [username]
+  - Host: proxy-academico.nees.com.br
+  - Port: 8225
+
+
+## (3) Instalar sua aplicação no servidor NEES
+
+Todos os seguintes comandos devem ser executados no servidor NEES 
+
+*Obs*: Se esta usando windows, os comandos seguintes devem ser executados no terminal do Putty (ou o terminal de qualquer cliente SSH)
+
+### Baixar seu projeto do GitHub para o servidor NEES
+
+```
+git clone [url of your GitHub.com repository] [folder name] 
+```
+
+## Instalar as librarias e pacotes da aplicação
+
+```
+cd [folder name]
+npm install 
+```
 
 
 ## Executar sua aplicação 
