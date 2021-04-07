@@ -12,7 +12,7 @@ ssh -p 8225 [username]@proxy-academico.nees.com.br
 *Obs.*:
 
 - Para o primeiro acesso, a senha são os oito últimos dígitos do seu número de celular.
-- Usuário windows para acesso na plataforma precisam baixar algum cliente SSH (https://www.putty.org).
+- Para usuário de windows, baixar algum cliente SSH (https://www.putty.org).
 
   - Nome do usuário: [username]
   - Host: proxy-academico.nees.com.br
