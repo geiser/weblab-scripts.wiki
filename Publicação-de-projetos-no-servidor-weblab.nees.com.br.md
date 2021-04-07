@@ -3,6 +3,12 @@ Welcome to the weblab-scripts wiki!
 
 # Publicação de projetos no servidor weblab.nees.com.br
 
+Os seguintes três passos são necessários:
+
+ - (1) Preparar o código para ser executado no servidor NEES
+ - (2) Acessar no servidor NEES
+ - (3) Instalar sua aplicação no servidor NEES
+
 
 ## (1) Preparar o código para ser executado no servidor NEES
 
