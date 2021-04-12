@@ -47,7 +47,7 @@ Deve-se mudar por:
 webapp/scripts/services.js
     this.save = function() {
         $http({
-            url: "hhttps://weblab.nees.com.br/[username]/save-response",
+            url: "https://weblab.nees.com.br/[username]/save-response",
             dataType: "json",
 ```
 
