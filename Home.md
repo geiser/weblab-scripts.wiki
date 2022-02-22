@@ -4,7 +4,7 @@ Welcome to the weblab-scripts wiki!
 # Publicação de projetos no servidor weblab.nees.com.br
 
 Os seguintes três passos são necessários:
-
+ - (0) Criar um fork do projeto GitHub
  - (1) Preparar o código para ser executado no servidor NEES
  - (2) Acessar no servidor NEES
  - (3) Instalar sua aplicação no servidor NEES
@@ -12,6 +12,8 @@ Os seguintes três passos são necessários:
 ## (0) Criar um fork do projeto GitHub
 
 Veja-se: https://docs.github.com/pt/get-started/quickstart/fork-a-repo
+
+A base do fork deve ser solicitado ao orientador
 
 ## (1) Preparar o código para ser executado no servidor NEES
 
