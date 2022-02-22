@@ -9,6 +9,9 @@ Os seguintes três passos são necessários:
  - (2) Acessar no servidor NEES
  - (3) Instalar sua aplicação no servidor NEES
 
+## (0) Criar um fork do projeto GitHub
+
+Veja-se: https://docs.github.com/pt/get-started/quickstart/fork-a-repo
 
 ## (1) Preparar o código para ser executado no servidor NEES
 
