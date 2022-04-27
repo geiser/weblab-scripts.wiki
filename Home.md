@@ -111,9 +111,16 @@ Inicializar a aplicação
 pm2 start Server.js
 ```
 
+> Para inicializar o aplicativo na nova versão do [gamification-workbench](https://github.com/geiser/gamification-workbench), primeiro compile o projeto com build e levante o servidor pm2 com os seguintes comandos:
+>  ```
+>  npm run build
+>  pm2 start "npm run server" --name stApp
+>  ```
+
+
 A aplicação irá rodar no website: 
 
- - https://weblab.nees.com.br/[username]
+ - https://weblab.nees.com.br/[username]/
 
 
 Parar a aplicação 
@@ -121,6 +128,12 @@ Parar a aplicação
 ```
 pm2 stop Server.js
 ```
+
+> Na nova versão do [gamification-workbench](https://github.com/geiser/gamification-workbench), para parar a aplicação empregue:
+> ```
+> pm2 stop stApp
+> ```
+
 
 Listar o estado da aplicação 
 
